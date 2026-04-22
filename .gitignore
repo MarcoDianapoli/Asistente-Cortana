@@ -1,0 +1,32 @@
+# Environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.so
+.Python
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Data (PERSONAL - no subir)
+reminders.db
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Config (opcional - descomenta si no quieres compartirlo)
+# config.json

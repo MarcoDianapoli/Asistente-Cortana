@@ -1,0 +1,27 @@
+{
+  "ollama": {
+    "model": "llama3.2:3b",
+    "base_url": "http://localhost:11434",
+    "temperature": 0.7
+  },
+  "whisper": {
+    "size": "base",
+    "device": "cuda",
+    "language": "es"
+  },
+  "audio": {
+    "wakeword_path": "assets/wakeword",
+    "wakeword_threshold": 0.5,
+    "piper_model": "assets/piper/en_US-lessac-medium.onnx",
+    "rvc_model": "assets/rvc/cortana.pth",
+    "rvc_pitch": 0,
+    "command_timeout": 5.0
+  },
+  "database": {
+    "path": "reminders.db"
+  },
+  "scheduler": {
+    "check_interval": 10
+  },
+  "gpu_memory_limit": 0.8
+}
